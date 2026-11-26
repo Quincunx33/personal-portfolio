@@ -776,30 +776,46 @@ export default function Home() {
               </button>
             </div>
 
-            <div className="social-links mt-8">
+            <div className="social-links mt-8" aria-label="Social media profiles">
               <a
                 href="https://github.com/Quincunx33"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Visit Tasfiya Tabassum GitHub Profile"
+                aria-label="Visit GitHub profile"
               >
                 GitHub <ArrowUpRight size={14} />
               </a>
               <a
-                href="https://instagram.com/tasfiya__tabassum__"
+                href="https://discord.gg/jW48hHEaY"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Visit Tasfiya Tabassum Instagram Profile"
+                aria-label="Join Discord"
               >
-                Instagram <ArrowUpRight size={14} />
+                Discord <ArrowUpRight size={14} />
               </a>
               <a
-                href="https://facebook.com/taissuuu"
+                href="https://youtube.com/@taaissu"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Visit Tasfiya Tabassum Facebook Profile"
+                aria-label="Visit YouTube channel"
               >
-                Facebook <ArrowUpRight size={14} />
+                YouTube <ArrowUpRight size={14} />
+              </a>
+              <a
+                href="https://www.reddit.com/u/taaissu/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Reddit profile"
+              >
+                Reddit <ArrowUpRight size={14} />
+              </a>
+              <a
+                href="https://x.com/taaissu"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit X profile"
+              >
+                X <ArrowUpRight size={14} />
               </a>
             </div>
           </div>
