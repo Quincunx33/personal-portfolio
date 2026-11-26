@@ -817,6 +817,22 @@ export default function Home() {
               >
                 X <ArrowUpRight size={14} />
               </a>
+              <a
+                href="https://instagram.com/tasfiya__tabassum__"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Instagram profile"
+              >
+                Instagram <ArrowUpRight size={14} />
+              </a>
+              <a
+                href="https://facebook.com/taissuuu"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Facebook profile"
+              >
+                Facebook <ArrowUpRight size={14} />
+              </a>
             </div>
           </div>
         </div>
