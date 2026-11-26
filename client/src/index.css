@@ -279,6 +279,7 @@ h1 em,h2 em,.large-statement em { font-weight:500; color:var(--amber); }
 .connect-copy { max-width:350px; padding-top:14px; }
 .connect-copy p { color:#6b645b; font-size:13px; line-height:1.85; margin-bottom:27px; }
 .social-links { display:flex; flex-wrap:wrap; gap:16px; margin-top:29px; }
+.social-brand-icon { width:18px; height:18px; flex:0 0 18px; display:block; }
 .social-links a { color:var(--ink); display:flex; gap:5px; align-items:center; border-bottom:1px solid rgba(17,17,16,.3); padding-bottom:4px; }
 .location-note { border-top:1px solid rgba(17,17,16,.2); padding-top:19px; margin-top:120px; display:flex; align-items:center; gap:10px; color:#756d62; }
 .location-note span { color:var(--amber); }
