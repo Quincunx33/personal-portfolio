@@ -783,7 +783,8 @@ export default function Home() {
                 rel="noopener noreferrer"
                 aria-label="Visit GitHub profile"
               >
-                GitHub <ArrowUpRight size={14} />
+                <svg className="social-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.57 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.61 1.55.23 2.69.12 2.98.72.79 1.15 1.8 1.15 3.03 0 4.33-2.63 5.28-5.14 5.56.4.35.76 1.03.76 2.08v3.11c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+                <span>GitHub</span> <ArrowUpRight size={14} />
               </a>
               <a
                 href="https://discord.gg/jW48hHEaY"
@@ -791,7 +792,8 @@ export default function Home() {
                 rel="noopener noreferrer"
                 aria-label="Join Discord"
               >
-                Discord <ArrowUpRight size={14} />
+                <svg className="social-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.7 5.3a18 18 0 0 0-4.4-1.4l-.55 1.12a16.7 16.7 0 0 0-5.5 0L8.7 3.9a18 18 0 0 0-4.4 1.4C1.5 9.5.75 13.2 1.1 16.9a18 18 0 0 0 5.4 2.75l1.16-1.9-1.83-.9.44-.34c3.53 1.63 7.36 1.63 10.85 0l.45.34-1.84.9 1.16 1.9a18 18 0 0 0 5.4-2.75c.42-4.3-.72-7.96-3.6-11.6ZM8.8 14.8c-1.06 0-1.93-.97-1.93-2.16s.85-2.16 1.93-2.16 1.95.97 1.93 2.16c0 1.19-.85 2.16-1.93 2.16Zm6.4 0c-1.06 0-1.93-.97-1.93-2.16s.85-2.16 1.93-2.16 1.95.97 1.93 2.16c0 1.19-.85 2.16-1.93 2.16Z"/></svg>
+                <span>Discord</span> <ArrowUpRight size={14} />
               </a>
               <a
                 href="https://youtube.com/@taaissu"
@@ -799,7 +801,8 @@ export default function Home() {
                 rel="noopener noreferrer"
                 aria-label="Visit YouTube channel"
               >
-                YouTube <ArrowUpRight size={14} />
+                <svg className="social-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
+                <span>YouTube</span> <ArrowUpRight size={14} />
               </a>
               <a
                 href="https://www.reddit.com/u/taaissu/"
@@ -807,7 +810,8 @@ export default function Home() {
                 rel="noopener noreferrer"
                 aria-label="Visit Reddit profile"
               >
-                Reddit <ArrowUpRight size={14} />
+                <svg className="social-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm5.5 8.2a1.4 1.4 0 0 1-2.4 1 5.8 5.8 0 0 0-6.2 0 1.4 1.4 0 1 1-1.1-.8 7.2 7.2 0 0 1 3.4-1.1l.7-3.2 3.3.7a1.2 1.2 0 1 1-.2 1.1l-2.3-.5-.4 1.9a7.2 7.2 0 0 1 3.4 1.1 1.4 1.4 0 0 1 1.8-.2ZM9 13.2a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm6 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm-6 3.1c1.7 1.3 4.3 1.3 6 0 .3-.2.7.2.4.5-1.9 1.7-4.9 1.7-6.8 0-.3-.3.1-.7.4-.5Z"/></svg>
+                <span>Reddit</span> <ArrowUpRight size={14} />
               </a>
               <a
                 href="https://x.com/taaissu"
@@ -815,7 +819,8 @@ export default function Home() {
                 rel="noopener noreferrer"
                 aria-label="Visit X profile"
               >
-                X <ArrowUpRight size={14} />
+                <svg className="social-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.8 5.8 22H2.6l7.3-8.4L1.2 2h6.5l4.5 6.7L18.9 2Zm-1.1 18h1.7L6.7 3.9H4.9L17.8 20Z"/></svg>
+                <span>X</span> <ArrowUpRight size={14} />
               </a>
               <a
                 href="https://instagram.com/tasfiya__tabassum__"
@@ -823,7 +828,8 @@ export default function Home() {
                 rel="noopener noreferrer"
                 aria-label="Visit Instagram profile"
               >
-                Instagram <ArrowUpRight size={14} />
+                <svg className="social-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2.1A2.9 2.9 0 0 0 4.1 7v10A2.9 2.9 0 0 0 7 19.9h10a2.9 2.9 0 0 0 2.9-2.9V7A2.9 2.9 0 0 0 17 4.1H7Zm5 2.4a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Zm0 2.1a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8Zm5.8-3a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6Z"/></svg>
+                <span>Instagram</span> <ArrowUpRight size={14} />
               </a>
               <a
                 href="https://facebook.com/taissuuu"
@@ -831,7 +837,8 @@ export default function Home() {
                 rel="noopener noreferrer"
                 aria-label="Visit Facebook profile"
               >
-                Facebook <ArrowUpRight size={14} />
+                <svg className="social-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8.9h3l.45-3.5H13.5V7.4c0-1 .28-1.7 1.75-1.7h1.85V2.55A25 25 0 0 0 14.4 2c-2.7 0-4.55 1.65-4.55 4.7v2.9H6.8v3.5h3.05V22h3.65Z"/></svg>
+                <span>Facebook</span> <ArrowUpRight size={14} />
               </a>
             </div>
           </div>
