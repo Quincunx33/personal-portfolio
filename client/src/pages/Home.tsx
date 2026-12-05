@@ -787,7 +787,7 @@ export default function Home() {
                 <span>GitHub</span> <ArrowUpRight size={14} />
               </a>
               <a
-                href="https://discord.gg/jW48hHEaY"
+                href="https://discord.com/users/1573614735650193499"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Join Discord"
